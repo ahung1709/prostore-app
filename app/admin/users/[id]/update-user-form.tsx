@@ -135,12 +135,16 @@ const UpdateUserForm = ({
                 onValueChange={field.onChange}
                 value={field.value.toString()}
               >
-                <SelectTrigger>
+                <SelectTrigger className='cursor-pointer'>
                   <SelectValue placeholder='Select a role' />
                 </SelectTrigger>
                 <SelectContent>
                   {USER_ROLES.map((role) => (
-                    <SelectItem key={role} value={role}>
+                    <SelectItem
+                      key={role}
+                      value={role}
+                      className='cursor-pointer'
+                    >
                       {role.charAt(0).toUpperCase() + role.slice(1)}
                     </SelectItem>
                   ))}

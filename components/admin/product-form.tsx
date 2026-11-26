@@ -132,7 +132,7 @@ const ProductForm = ({
                 />
                 <Button
                   type='button'
-                  className='bg-gray-500 hover:bg-gray-600 text-white px-4 py-1 mt-2'
+                  className='bg-gray-500 hover:bg-gray-600 text-white px-4 py-1 mt-2 cursor-pointer'
                   onClick={() =>
                     form.setValue(
                       'slug',
@@ -308,6 +308,7 @@ const ProductForm = ({
                       checked={field.value}
                       onCheckedChange={field.onChange}
                       aria-invalid={fieldState.invalid}
+                      className='cursor-pointer'
                     />
                     <FieldLabel htmlFor={field.name}>Is Featured?</FieldLabel>
                   </div>
@@ -374,7 +375,7 @@ const ProductForm = ({
           type='submit'
           size='lg'
           disabled={form.formState.isSubmitting}
-          className='button col-span-2 w-full'
+          className='button col-span-2 w-full cursor-pointer'
         >
           {form.formState.isSubmitting ? 'Submitting' : `${type} Product`}
         </Button>

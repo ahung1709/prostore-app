@@ -52,7 +52,9 @@ const DeleteDialog = ({
           </AlertDialogDescription>
         </AlertDialogHeader>
         <AlertDialogFooter>
-          <AlertDialogCancel>Cancel</AlertDialogCancel>
+          <AlertDialogCancel className='cursor-pointer'>
+            Cancel
+          </AlertDialogCancel>
           <Button
             variant='destructive'
             size='sm'

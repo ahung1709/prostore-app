@@ -17,15 +17,19 @@ const Search = async () => {
     <form action='/search' method='GET'>
       <div className='flex w-full max-w-sm items-center space-x-2'>
         <Select name='category'>
-          <SelectTrigger className='w-[180px]'>
+          <SelectTrigger className='w-[180px] cursor-pointer'>
             <SelectValue placeholder='All' />
           </SelectTrigger>
           <SelectContent>
-            <SelectItem key='All' value='all'>
+            <SelectItem key='All' value='all' className='cursor-pointer'>
               All
             </SelectItem>
             {categories.map((x) => (
-              <SelectItem key={x.category} value={x.category}>
+              <SelectItem
+                key={x.category}
+                value={x.category}
+                className='cursor-pointer'
+              >
                 {x.category}
               </SelectItem>
             ))}

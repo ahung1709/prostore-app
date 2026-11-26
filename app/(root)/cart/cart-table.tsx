@@ -60,6 +60,7 @@ const CartTable = ({ cart }: { cart?: Cart }) => {
                     </TableCell>
                     <TableCell className='flex-center gap-2'>
                       <Button
+                        className='cursor-pointer'
                         disabled={isPending}
                         variant='outline'
                         type='button'
@@ -83,6 +84,7 @@ const CartTable = ({ cart }: { cart?: Cart }) => {
                       </Button>
                       <span>{item.qty}</span>
                       <Button
+                        className='cursor-pointer'
                         disabled={isPending}
                         variant='outline'
                         type='button'
@@ -119,7 +121,7 @@ const CartTable = ({ cart }: { cart?: Cart }) => {
                 </span>
               </div>
               <Button
-                className='w-full'
+                className='w-full cursor-pointer'
                 disabled={isPending}
                 onClick={() =>
                   startTransition(() => router.push('/shipping-address'))
