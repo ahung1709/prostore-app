@@ -10,6 +10,7 @@ import {
   SheetTrigger,
 } from '@/components/ui/sheet';
 import UserButton from './user-button';
+import Search from './search';
 
 const Menu = () => {
   return (
@@ -25,10 +26,11 @@ const Menu = () => {
       </nav>
       <nav className='md:hidden'>
         <Sheet>
-          <SheetTrigger className='align-middle'>
+          <SheetTrigger className='align-middle cursor-pointer'>
             <EllipsisVertical />
           </SheetTrigger>
-          <SheetContent className='flex flex-col items-start p-5'>
+          <SheetContent className='flex flex-col items-start p-5 pt-15'>
+            <Search />
             <SheetTitle>Menu</SheetTitle>
             <ModeToggle />
             <Button asChild variant='ghost'>
